@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Fictícia - Soluções Digitais</title>
+    <link rel="stylesheet" href="estilos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <h1>Agência **[Digital Flow]**</h1>
+        </div>
+        <nav class="main-nav">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">&#9776;</label>
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre-nos">Sobre Nós</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-banner">
+            <div class="container">
+                <h2>Transformamos Ideias em Resultados Digitais.</h2>
+                <p>Nosso diferencial é a **estratégia focada no cliente** e design inovador.</p>
+                <img src="banner-grande.jpg"
+                     srcset="banner-pequeno.jpg 600w, banner-medio.jpg 1000w, banner-grande.jpg 1600w"
+                     sizes="(max-width: 600px) 100vw, (max-width: 1000px) 80vw, 50vw"
+                     alt="Banner de Boas-Vindas da Agência Digital Flow"
+                     class="banner-image">
+            </div>
+        </section>
+
+        <section id="sobre-nos" class="section-padding">
+            <div class="container">
+                <h3>✨ Nossa Missão</h3>
+                <p>Somos uma agência dedicada a criar soluções digitais que **impulsionam o crescimento** de negócios. Nossos valores são **inovação**, **transparência** e **compromisso** com o sucesso do cliente.</p>
+            </div>
+        </section>
+
+        <section id="servicos" class="section-padding services-grid">
+            <div class="container">
+                <h3>🛠️ Nossos Serviços</h3>
+                <div class="grid-layout">
+                    <article class="service-item">
+                        <h4>Design Gráfico</h4>
+                        <p>Identidade visual e materiais de marketing.</p>
+                    </article>
+                    <article class="service-item">
+                        <h4>Desenvolvimento Web</h4>
+                        <p>Sites e sistemas web responsivos e de alta performance.</p>
+                    </article>
+                    <article class="service-item">
+                        <h4>Branding e Estratégia</h4>
+                        <p>Posicionamento de marca e planejamento digital.</p>
+                    </article>
+                    <article class="service-item">
+                        <h4>Marketing de Conteúdo</h4>
+                        <p>Criação de conteúdo relevante para engajar seu público.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="section-padding testimonials-flex">
+            <div class="container">
+                <h3>💬 O que dizem nossos clientes</h3>
+                <div class="depoimento-list">
+                    <blockquote class="depoimento-card">
+                        <p>"O desenvolvimento do nosso site superou as expectativas. Totalmente profissional e dentro do prazo!"</p>
+                        <footer>- Cliente **[Empresa Alfa]**</footer>
+                    </blockquote>
+                    <blockquote class="depoimento-card">
+                        <p>"A nova identidade visual da nossa marca gerou um aumento significativo na credibilidade."</p>
+                        <footer>- Cliente **[Startup Beta]**</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section-padding">
+            <div class="container contact-info-form">
+                <h3>📞 Fale Conosco</h3>
+                <div class="contact-details">
+                    <p>📧 Email: contato@agenciaficticia.com</p>
+                    <p>☎️ Telefone: (11) 9876-5432</p>
+                    <p>📍 Endereço: Av. Fictícia, 123 - Cidade Digital, SP</p>
+                </div>
+
+                <form class="contact-form">
+                    <h4>Envie sua mensagem:</h4>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+                    <button type="submit" class="button-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Agência [Digital Flow]. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

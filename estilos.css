@@ -1,0 +1,238 @@
+/* Variáveis de Cores (Exemplo de paleta moderna) */
+:root {
+    --primary-color: #0077B6; /* Azul vibrante */
+    --secondary-color: #48CAE4; /* Azul claro */
+    --text-dark: #2A2A2A;
+    --text-light: #F8F8F8;
+    --bg-light: #FFFFFF;
+    --bg-dark: #001A33;
+    --spacing-unit: 1rem;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    /* Define 1rem como 10px para facilitar o cálculo (1.6rem = 16px) */
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    font-size: 1.6rem; /* Tamanho da fonte base (16px) */
+    background-color: var(--bg-light);
+}
+
+.container {
+    /* Largura máxima e centralização, usa vw para telas muito grandes */
+    max-width: 1200px;
+    width: 90vw;
+    margin: 0 auto;
+}
+
+.section-padding {
+    padding: 6rem 0; /* Unidade relativa */
+}
+
+.main-header {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    padding: var(--spacing-unit) 0;
+    /* Flexbox para alinhar logo e nav */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky; /* Fixo no topo */
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header .logo h1 {
+    font-size: 2.4rem;
+    padding-left: 5vw; /* Espaçamento relativo */
+}
+
+.nav-list {
+    list-style: none;
+    /* Flexbox para itens do menu */
+    display: flex;
+    padding-right: 5vw;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: var(--text-light);
+    padding: 1rem 1.5rem; /* Unidade relativa */
+    display: block;
+    transition: background-color 0.3s;
+}
+
+.nav-list li a:hover {
+    background-color: var(--primary-color);
+}
+
+/* Esconde o ícone do menu-hambúrguer por padrão em desktop */
+.menu-icon, #menu-toggle {
+    display: none;
+}
+
+.services-grid .grid-layout {
+    display: grid;
+    gap: 3rem; /* Espaçamento entre itens */
+    /* CSS Grid Responsivo com auto-fit e minmax */
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    margin-top: 3rem;
+}
+
+.service-item {
+    background-color: #f4f4f4;
+    padding: 2.5rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.service-item:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.testimonials-flex {
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+}
+
+.depoimento-list {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os cards quebrem a linha */
+    gap: 2rem;
+    margin-top: 3rem;
+    justify-content: center;
+}
+
+.depoimento-card {
+    background-color: var(--bg-light);
+    padding: 2rem;
+    border-left: 0.5rem solid var(--primary-color);
+    border-radius: 0.5rem;
+    /* Tamanho relativo, mas com flex-grow para ocupar espaço */
+    flex: 1 1 40rem; /* flex-grow: 1, flex-shrink: 1, flex-basis: 40rem (largura mínima) */
+    max-width: 45%; /* Limita a largura para que não ocupem 100% em telas grandes */
+}
+
+.contact-info-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4rem;
+}
+
+.contact-details {
+    flex: 1 1 30rem;
+}
+
+.contact-form {
+    flex: 1 1 40rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 0.4rem;
+    /* Garante que o input seja responsivo */
+    width: 100%;
+    font-size: 1.6rem;
+}
+
+.button-primary {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border: none;
+    padding: 1.2rem 2.5rem;
+    margin-top: 2rem;
+    cursor: pointer;
+    border-radius: 0.5rem;
+    font-size: 1.8rem;
+    transition: background-color 0.3s;
+}
+
+/* Imagens responsivas por padrão */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; /* Remove o espaço extra abaixo de imagens */
+}
+
+/* Media Query para telas menores (Dispositivos Móveis - Menu Hambúrguer) */
+@media (max-width: 768px) {
+    /* 1. Responsividade do Menu */
+    .nav-list {
+        /* Esconde a lista em mobile por padrão */
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 6rem; /* Ajusta para abaixo do header */
+        left: 0;
+        background-color: var(--bg-dark);
+        padding: 2rem 0;
+    }
+
+    .nav-list li {
+        text-align: center;
+        width: 100%;
+    }
+
+    .nav-list li a {
+        padding: 1.5rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+        padding-right: 5vw;
+        font-size: 3rem;
+        line-height: 1;
+    }
+
+    /* Mostra o menu quando o checkbox estiver marcado */
+    #menu-toggle:checked ~ .nav-list {
+        display: flex;
+    }
+
+    /* 2. Responsividade das Seções */
+    .hero-banner .container {
+        text-align: center;
+    }
+
+    .depoimento-card {
+        max-width: 100%; /* Ocupa a largura total em mobile */
+        flex-basis: 100%;
+    }
+}
+
+/* Media Query para telas médias (Tablets) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    /* Ajustes específicos de espaçamento ou tamanho para tablets */
+    .depoimento-card {
+        flex-basis: 45%;
+    }
+}
